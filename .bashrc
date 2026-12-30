@@ -9,10 +9,14 @@ set -o vi
 
 PS1="\[\033[1;34m\][\$(date +%H:%M)][\u@\h:\w]\$(__git_ps1)\[\033[0m\]\n$ "
 
-#local commands
+#--------------------------------
+# start of local commands
+# {{{{{{{{
 
 
-#end local commands
+# }}}}}}}}
+# end of local commands
+#--------------------------------
 
 function detached_git()
 {
